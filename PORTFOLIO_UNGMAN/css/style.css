@@ -1,0 +1,201 @@
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fafafa;
+            scroll-behavior: smooth;
+        }
+        .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        a { text-decoration: none;  transition: 0.3s; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+        section { padding: 50px 0; }
+        h2 { font-size: 1.8rem; margin-bottom: 25px; color: #2c0547; border-bottom: 2px solid #e0c8f0; padding-bottom: 10px; }
+        h3 { font-size: 1.3rem; margin: 20px 0 12px; color: #4a148c; }
+        p { margin-bottom: 12px; }
+
+        /* === Шапка === */
+        .top-bar {
+            background: #2c0547;
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .top-bar .wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            color: #fff;
+        }
+        .logo img { height: 40px; border-radius: 4px; }
+        .menu {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .menu a {
+            color: #f3e5f5;
+            font-size: 0.95rem;
+            padding: 5px 8px;
+            border-radius: 4px;
+        }
+        .menu a:hover {
+            background: #e0c8f0;
+            color: #2c0547;
+        }
+
+        /* === Hero === */
+        .hero {
+            background: linear-gradient(135deg, #a75dd9, #c276ce);
+            padding: 60px 0;
+            text-align: center;
+        }
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .hero-text {
+            max-width: 600px;
+            text-align: left;
+        }
+        .hero-text h1 {
+            font-size: 2rem;
+            margin: 10px 0;
+            color: #2c0547;
+        }
+        .hero-text .subtitle {
+            color: #555;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        .hero-info {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+        .badge {
+            background: #fff;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+           
+        }
+        .hero-photo img {
+            width: 200px;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 12px;
+          
+        }
+
+        /* === Секции === */
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+           
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .list { margin-left: 20px; }
+        .list li {
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+        }
+        .list li::before {
+          
+           
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        .placeholder {
+            background: #f5f5f5;
+            border: 2px dashed #ccc;
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            color: #777;
+            margin: 15px 0;
+        }
+
+        /* === Компетенции === */
+        .comp-group { margin-bottom: 30px; }
+        .comp-list li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+        .comp-list li::before {
+        
+           
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        .comp-list strong { color: #2c0547; }
+
+        /* === Достижения === */
+        .achieve-card {
+            text-align: center;
+            padding: 20px;
+        }
+        .achieve-card h3 { margin-top: 0; }
+       
+        /* === Контакты и футер === */
+        .footer {
+            background: #2c0547;
+            color: #f3e5f5;
+            padding: 40px 0 20px;
+            text-align: center;
+        }
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .footer-links a:hover { color: #e0c8f0; }
+        .contacts p { margin: 8px 0; }
+        .social {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .social img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            transition: transform 0.3s;
+        }
+        .social img:hover { transform: scale(1.1); }
+        .copyright {
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 1px solid #4a148c;
+            font-size: 0.9rem;
+            color: #d1c4e9;
+        }
+
+        
